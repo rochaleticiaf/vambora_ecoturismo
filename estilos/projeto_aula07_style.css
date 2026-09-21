@@ -1,0 +1,442 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+/* body */
+body{
+    background-color: #fffdf7;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+h2{
+    color: #3d572e;
+    font-size: 2rem;
+    padding-left: 3rem;
+    font-size: 3rem;
+    margin-block-start: 0.8em;
+    margin-block-end: 0.8em;
+}
+
+/* input and button*/
+input[type="radio"], input[type="checkbox"]{
+    accent-color: #CCD595;
+    margin: 3px;
+    color: #3d572e; 
+}
+
+input[type="text"]{
+    width: stretch;
+    padding: 0.8rem;
+    border: 2px solid #CCD595;
+    outline: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+input[type="password"], input[type="email"], input[type="tel"]{
+    width: stretch;
+    padding: 0.8rem;
+    border: 2px solid #CCD595;
+    outline: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+input[type="date"], input[type="number"]{
+    width: stretch;
+    padding: 0.8rem;
+    border: 2px solid #CCD595;
+    outline: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+input::placeholder{
+    color: #3d572e;
+}
+
+.flex-input{
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+}
+
+select{
+    width: stretch;
+    padding: 0.8rem;
+    border: 2px solid #CCD595;
+    outline: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+button{
+    background-color: #CCD595;
+    border: 2px solid #CCD595;
+    padding: 0.8rem;
+    color: #3d572e;
+    border-radius: 10px;
+    cursor:pointer;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+button:hover{
+    background-color: transparent;
+    border: 2px solid #CCD595;
+    color: #3d572e;
+}
+
+/* header */
+header{
+    padding: 1rem;
+    background-color: #fffdf7;
+    color: #CCD595;
+    text-align: center;
+    align-items: center;
+    display: flex;
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    right: 0;
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    text-align: right;
+    padding-right: 60px;
+    padding-left: 60px;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+}
+
+nav ul li a{
+    color: #8a9b4d;
+    text-decoration: none;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+nav ul li a:hover{
+    color: #3d572e;
+}
+
+/* section sobre */
+.sobre{
+    width: 80%;
+    text-align: left;
+    padding: 3rem;
+}
+
+.section-sobre{
+    width: 100%;
+    min-height: 85vh;
+    background-image: linear-gradient(rgb(255 253 247 / 1), rgb(255 253 247 / 0.3), rgba(255 253 247 / 0.1)), url(img/sobre-bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.sobre-texto{
+    width: 63%;
+    text-align: left;
+    padding: 1rem;
+    font-size: 1.2rem;
+    color: #3d572e;
+    background-color: rgba(255, 253, 247, 0.8);
+    border-radius: 30px;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+
+.sobre-texto p{
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+}
+
+.sobre-texto a{
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    color: #3a4807;
+    text-decoration: none;
+}
+
+.sobre-texto a:hover{
+    color: #8a9b4d;
+}
+
+h1{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 3.8rem;
+    color: #8a9b4d;
+    margin: 2rem 0;
+}
+
+/* section destinos */
+.destinos-lista li{
+    color: #8a9b4d;
+}
+
+.destinos-lista li:hover{
+    cursor: pointer;
+    color: #3a4807;
+}
+
+#destinos{
+    display: grid;
+    grid-template-areas:
+        "destinos-lista lista-imagens lista-imagens";
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.destinos-lista ul{
+    text-align: left;
+    padding: 3rem;
+    font-size: 1.2rem;
+    color: #3d572e;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    grid-area: destinos-lista;
+}
+
+.lista-imagens{
+    margin-top: 7rem;
+    margin-bottom: 2rem;
+    width: 950px;
+    height: 700px;
+    text-align: center;
+    grid-area: lista-imagens;
+}
+
+.destino-imagem{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* section pacotes */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border-color: #CCD595;
+    border-radius: 1rem;
+}
+
+th{
+    background-color: #CCD595;
+    color: #3d572e;
+    padding: 1rem;
+}
+
+td{
+    color: #3d572e;
+    padding: 1rem;
+    text-align: center;
+}
+
+.tab {
+    margin-left: 15px;
+    overflow: hidden;
+}
+
+.tab button {
+    float: left;
+    transition: 0.3s;
+    background-color: transparent;
+    padding: 0.8rem;
+    color: #3d572e;
+    border-radius: 10px 10px 0 0;
+    cursor:pointer;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    border: none;
+}
+
+.tab button.active {
+    background-color: #CCD595;
+}
+
+.tabcontent {
+    margin-bottom: 2rem;
+    display: none;
+    padding: 0 15px;
+    border-top: none;
+    animation: fadeEffect 1s; /* Fading effect */
+}
+
+/* section orcamento */
+#orcamento{
+    display: flex;
+}
+.orcamento-texto{
+    width: 55%;
+    text-align: left;
+    margin-bottom: 2rem;
+}
+.orcamento-form{
+    padding: 2rem;
+    width: 45%;
+    text-align: left;
+}
+
+.orcamento-form p{
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+}
+
+fieldset{
+    width: 100%;
+    border: 2px solid #CCD595;
+    border-radius: 10px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-inline: 2px;
+    padding-block: 0.35em 0.625em;
+}
+
+textarea{
+    background-color: transparent;
+    outline: none;
+    border-radius: 10px;
+    border: 2px solid #CCD595;
+    color: #3d572e; 
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+.input-full{
+    width: 100%;
+}
+.input-60{
+    width: 60%;
+}
+.input-40{
+    width: 40%;
+}
+.input-50{
+    width: 50%;
+}
+
+/* section localizacao */
+.localizacao-endereco{
+    width: 100%;
+    text-align: center;
+    padding: 3rem;
+    display: flex;
+}
+
+.localizacao-endereco p{
+    font-size: 1.2rem;
+}
+
+iframe{
+    width: 50%;
+    height: 450px;
+    border: none;
+    margin-right: 2rem;
+    border-radius: 10px;
+}
+
+/* section footer */
+footer{
+    min-height: 15vh;
+    background-color: #CCD595;
+    color: #3d572e;
+}
+
+footer h2{
+    padding-left: 0;
+    font-size: 2rem;
+    margin-block-start: 0.3em;
+    margin-block-end: 0.3em;
+}
+
+footer p{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+} 
+
+.containerfooter{
+    display: grid;
+    grid-template-areas:
+        "contatos copyright sociais";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3vh;
+    margin-left: 3vh;
+    margin-right: 3vh;
+}
+.containerfooter section{
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    margin: 1rem 0;
+}
+.containerfooter section.contatos{
+    grid-area: contatos;
+}
+.containerfooter section.copyright{
+    grid-area: copyright;
+}
+.containerfooter section ul li{
+    list-style-type: none;
+}
+.containerfooter section.sociais{
+    grid-area: sociais;
+}
+#sociais a{
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #3d572e;
+}

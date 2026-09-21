@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+
+        <link rel='stylesheet' type='text/css' href='projeto_aula07_style.css'>
+
+        <link rel="icon" type="image/png" sizes="32x32" href="img/faviconEcotur2.png" alt="Logotipo VAMBORA EcoTurismo Brasil">
+        <title>EcoTurismo Brasil</title>
+
+    </head>
+
+    <body>
+
+        <header>
+            <img src="img/VAMBORAnav.png" alt="Logotipo VAMBORA EcoTurismo Brasil" width="180" height="90">
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#destinos">Destinos</a></li>
+                    <li><a href="#pacotes">Pacotes</a></li>
+                    <li><a href="#orcamento">Orçamentos</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                    <li><a href="#contatos">Contatos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="sobre" class="section-sobre">
+            <div class="sobre">
+                <h1>VAMBORA - EcoTurismo Brasil</h1>
+                <div class="sobre-texto">
+                    <p>Somos uma empresa dedicada a promover o turismo sustentável e a conservação ambiental no Brasil.</p>
+                    <p>Elaboramos pacotes turísticos que combinam aventura, natureza e cultura, sempre com foco na sustentabilidade, além de serviços
+                        personalizados para aqueles que buscam uma experiência única de forma a atender às necessidades de cada cliente.</p>
+                    <p>Contamos com uma equipe experiente e comprometida com a excelência no atendimento.</p>
+                    <p><a href="#destinos">Explore nossos destinos</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="destinos">
+            <div class="destinos-lista">
+                <h2>DESTINOS</h2>
+                <ul>
+                    <li id="amazonia">Amazônia</li>
+                    <li id="cambara">Cambará do Sul</li>
+                    <li id="diamantina">Chapada Diamantina</li>
+                    <li id="jalapao">Jalapão</li>
+                    <li id="bonito">Bonito</li>
+                    <li id="lencois">Lençóis Maranhenses</li>
+                    <li id="noronha">Fernando de Noronha</li>
+                    <li id="veadeiros">Chapada dos Veadeiros</li>
+                    <li id="abrolhos">Abrolhos</li>
+                    <li id="pantanal">Pantanal</li>
+                </ul>
+            </div>
+            <div class="lista-imagens">
+                        <img class="destino-imagem" id="img-1" src="img/amazonia.jpg" alt="Imagem de Arara com penagem azul, verde e amarela.">
+                        <img class="destino-imagem" id="img-2" hidden src="img/cambara-sul.jpg" alt="Imagem dos Cânions de Cambará do Sul.">
+                        <img class="destino-imagem" id="img-3" hidden src="img/chapada-diamantina.jpg" alt="Imagem da Chapada Diamantina, região de serra e planaltos situada no centro da Bahia.">
+                        <img class="destino-imagem" id="img-4" hidden src="img/jalapao.webp" alt="Imagem do Jalapão, lago com águas cristalinas de cor esverdeada, cercada por vegetação natural.">
+                        <img class="destino-imagem" id="img-5" hidden src="img/bonito.jpg" alt="Imagem de grupo fazendo trilha pelas águas cristalinas de Bonito, MS, cercado por vegetação naturão e formações rochosas.">
+                        <img class="destino-imagem" id="img-6" hidden src="img/lencois.jpg" alt="Imagem dos Lençóis Maranhenses, paisagem famosa pelas suas dunas de areia branca e lagoas cristalinas de água doce no estado do Maranhão." active>
+                        <img class="destino-imagem" id="img-7" hidden src="img/noronha.jpg" alt="Imagem de bugre vermelho na costa ao lado de placa turística de Fernando de Noronha, arquipélago vulcânico com praia de águas cristalinas.">
+                        <img class="destino-imagem" id="img-8" hidden src="img/chapada-veadeiros.jpg" alt="Imagem da Chapada dos Veadeiros, parque natural com formações rochosas e cachoeiras, cercada de vegetação natural e águas cristalinas.">
+                        <img class="destino-imagem" id="img-9" hidden src="img/abrolhos-bahia.jpeg" alt="Imagem de mergulhadores avistando tartaruga marinha em Abrolhos, parque marinho na Bahia.">
+                        <img class="destino-imagem" id="img-10" hidden src="img/pantanal.jpg" alt="Imagem de onça pintada, símbolo do Pantanal, na beira do rio e vegetação ao fundo.">
+            </div>
+
+        </section>   
+
+        <section id="pacotes">
+            <h2>PACOTES DE FÉRIAS</h2>
+            <div class="tab">
+                <button class="tablinks" onclick="openYear(event, '2026')" id="defaultOpen">2026</button>
+                <button class="tablinks" onclick="openYear(event, '2027')">2027</button>
+            </div>
+
+            <!-- Tab content -->
+            <div id="2026" class="tabcontent">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Destino</th>
+                            <th>Partida</th>
+                            <th>Serviços</th>
+                            <th>Investimento</th>
+                        </tr>
+                        <tbody>
+                            <tr>
+                                <td>Amazônia</td>
+                                <td>Outubro 2026</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>5 dias / 4 noites</p>
+                                    <p>Refeições incluídas</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 5.500</td>
+                            </tr>
+                            <tr>
+                                <td>Cambará do Sul</td>
+                                <td>Novembro 2026</td>
+                                <td>
+                                    <p>Transporte + Hospedagem</p>
+                                    <p>3 dias / 2 noites</p>
+                                    <p>Refeições não incluídas</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 1.850</td>
+                            </tr>
+                            <tr>
+                                <td>Chapada Diamantina</td>
+                                <td>Novembro 2026</td>
+                                <td>
+                                    <p>Transporte + Hospedagem</p>
+                                    <p>4 dias / 3 noites</p>
+                                    <p>Café da manhã incluído</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 1.960</td>
+                            </tr>
+                            <tr>
+                                <td>Fernando de Noronha</td>
+                                <td>Dezembro 2026</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>5 dias / 4 noites</p>
+                                    <p>Refeições não incluídas</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 4.690</td>
+                            </tr>
+                        </tbody>
+                    </thead>
+                </table>
+            </div>
+
+            <div id="2027" class="tabcontent">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Destino</th>
+                            <th>Partida</th>
+                            <th>Serviços</th>
+                            <th>Investimento</th>
+                        </tr>
+                        <tbody>
+                            <tr>
+                                <td>Jalapão</td>
+                                <td>Janeiro 2027</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>3 dias / 2 noites</p>
+                                    <p>Café da manhã incluído</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 2.490</td>
+                            </tr>
+                            <tr>
+                                <td>Bonito</td>
+                                <td>Janeiro 2027</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>4 dias / 3 noites</p>
+                                    <p>Café da manhã incluído</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 1.640</td>
+                            </tr>
+                            <tr>
+                                <td>Chapada dos Veadeiros</td>
+                                <td>Fevereiro 2027</td>
+                                <td>
+                                    <p>Transporte + Hospedagem</p>
+                                    <p>6 dias / 5 noites</p>
+                                    <p>Refeições não incluídas</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 1.350</td>
+                            </tr>
+                            <tr>
+                                <td>Abrolhos</td>
+                                <td>Fevereiro 2027</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>5 dias / 4 noites</p>
+                                    <p>Café da manhã incluído</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 2.500</td>
+                            </tr>
+                            <tr>
+                                <td>Lençóis Maranhenses</td>
+                                <td>Março 2027</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>5 dias / 4 noites</p>
+                                    <p>Refeições incluídas</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 3.150</td>
+                            </tr>
+                            <tr>
+                                <td>Pantanal</td>
+                                <td>Maio 2027</td>
+                                <td>
+                                    <p>Voo + Hospedagem</p>
+                                    <p>8 dias / 7 noites</p>
+                                    <p>Café da manhã incluído</p>
+                                    
+                                </td>
+                                <td>a partir de R$ 7.990</td>
+                            </tr>
+                        </tbody>
+                    </thead>
+                </table>
+            </div>
+        </section>
+
+        <section id="orcamento">
+            <div class="orcamento-texto">
+                <h2>SUA VIAGEM DOS SONHOS COMEÇA AQUI!</h2>
+                <img src="img/personalizada.png" alt="Ilustração de uma mulher viajante com mochila descobrindo a natureza" width="80%">
+            </div>
+            
+            <form action="#" method="POST" class="orcamento-form"> 
+                <fieldset> 
+                    <legend>Solicite um Orçamento Personalizado</legend> 
+
+                    <p class="input-full"> 
+                        <label for="nome-cliente">Nome Completo</label><br> 
+                        <input type="text" id="nome-cliente" name="nome" required minlength="10"> 
+                    </p> 
+                    <div class="flex-input">
+                        <p class="input-60">
+                            <label for="email-cliente">Email</label><br> 
+                            <input type="email" id="email-cliente" name="email" required placeholder="exemplo@email.com"> 
+                        </p>
+                        <p class="input-40">
+                            <label for="tel-cliente">Telefone</label><br> 
+                            <input type="tel" id="tel-cliente" name="telefone" placeholder="(00) 00000-0000" pattern="\(\d{2}\) \d{5}-\d{4}"> 
+                        </p>
+                    </div>
+                    <div class="flex-input">
+                        <p class="input-60">
+                            <label for="select-servico">Destino da Viagem</label><br>
+                            <select id="select-servico" name="servico" required> 
+                                <option value="">Selecione...</option>
+                                <option value="abrolhos">Abrolhos</option>
+                                <option value="amazonia">Amazônia</option>
+                                <option value="bonito">Bonito</option>
+                                <option value="cambara-sul">Cambará do Sul</option>
+                                <option value="chapada-diamantina">Chapada Diamantina</option>
+                                <option value="chapada-veadeiros">Chapada dos Veadeiros</option>
+                                <option value="fernando-noronha">Fernando de Noronha</option>
+                                <option value="jalapao">Jalapão</option>
+                                <option value="lencois-maranhenses">Lençóis Maranhenses</option>
+                                <option value="pantanal">Pantanal</option>
+                            </select> 
+                        </p>
+                         <p class="input-40">
+                            <label for="viajantes">Viajantes</label><br> 
+                            <input type="number" id="viajantes" name="viajantes" value="1" min="1" max="15">
+                        </p> 
+                    </div>
+                    <div class="flex-input">
+                        <p class="input-50"> 
+                            <label for="data-partida">Data de Partida</label><br> 
+                            <input type="date" id="data-partida" name="data-partida"> 
+                        </p>
+
+                        <p class="input-50"> 
+                            <label for="data-retorno">Data de Retorno</label><br> 
+                            <input type="date" id="data-retorno" name="data-retorno"> 
+                        </p>     
+                                     
+                    </div>
+                    <div>
+                        <p class="input-full">
+                            <label class="quebra">Preferência de Alojamento</label><br>
+                            <input type="checkbox" name="hotel" value="Hotel">Hotel
+                            <input type="checkbox" name="pousada" value="Pousada">Pousada
+                            <input type="checkbox" name="casa_ferias" value="Casa de Férias">Casa de Férias
+                            <input type="checkbox" name="acampamento" value="Acampamento">Acampamento
+                            <input type="checkbox" name="resort" value="Resort">Resort
+                        </p>
+                    </div>
+                    <div class="flex-input">
+                        <p class="input-50"> 
+                            <label>Necessita de Transporte</label><br> 
+                            <input type="radio" id="t-sim" name="transporte" value="s" checked> 
+                            <label for="t-sim">Sim</label> 
+
+                            <input type="radio" id="t-nao" name="transporte" value="n"> 
+                            <label for="t-nao">Não</label> 
+                        </p>
+
+                        <p class="input-50"> 
+                            <label>Necessita de Guia</label><br> 
+                            <input type="radio" id="g-sim" name="guia" value="s" checked > 
+                            <label for="g-sim">Sim</label> 
+
+                            <input type="radio" id="g-nao" name="guia" value="n"> 
+                            <label for="g-nao">Não</label> 
+                        </p>
+                    </div>
+
+                    <p> 
+                        <label for="info">Informações Adicionais</label><br> 
+                        <textarea id="info" name="info" rows="4" cols="90" maxlength="250"></textarea> 
+                    </p> 
+
+                    <button id="solicitar" type="button">Solicitar Orçamento</button>
+
+                </fieldset>
+            </form>
+            
+        </section>
+
+        <section id="localizacao">
+            <h2>LOCALIZAÇÃO</h2>
+            <div class="localizacao-endereco">
+                <iframe src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Cidade_do_Rio_de_Janeiro_%28Centro%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" title="Mapa do Centro do Rio de Janeiro" frameborder="0"></iframe>
+                <p>Rua da Empresa VAMBORA EcoTurismo, nº 21 - Rio de Janeiro/RJ, 00000-000, Brasil</p>
+            </div>
+        </section>
+
+        <footer>
+            <div class="containerfooter">
+                <section id="contatos">
+                    <h2>CONTATOS</h2>
+                    <p class="email-ecotur">vambora.ecotur@gmail.com</p>
+                    <p class="tel-ecotur">+55 21 8326-8687</p>
+                </section>
+
+                <section id="copyright">
+                    <img src="img/VAMBORA-Photoroom.png" alt="Logotipo VAMBORA EcoTurismo Brasil" width="80" height="80">
+                    <p>&copy; 2026 VAMBORA EcoTurismo Brasil. Todos os direitos reservados.</p>
+                </section>
+
+                <section id="sociais">
+                    <h2>REDES SOCIAIS</h2>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </section>
+            </div>
+        </footer>
+
+    </body>
+
+    <script>
+        function openYear(evt, year) {
+            // Declare all variables
+            var i, tabcontent, tablinks;
+
+            // Get all elements with class="tabcontent" and hide them
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+
+            // Get all elements with class="tablinks" and remove the class "active"
+            tablinks = document.getElementsByClassName("tablinks");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+
+            // Show the current tab, and add an "active" class to the button that opened the tab
+            document.getElementById(year).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+        // Get the element with id="defaultOpen" and click on it
+        document.getElementById("defaultOpen").click();
+
+        document.getElementById("solicitar").addEventListener("click", function() {
+            alert("Orçamento solicitado com sucesso! Entraremos em contato em breve.");
+        });
+
+        function hideImages(){
+            // Hide all images
+            document.getElementById("img-1").hidden = true;
+            document.getElementById("img-2").hidden = true;
+            document.getElementById("img-3").hidden = true;
+            document.getElementById("img-4").hidden = true;
+            document.getElementById("img-5").hidden = true;
+            document.getElementById("img-6").hidden = true;
+            document.getElementById("img-7").hidden = true;
+            document.getElementById("img-8").hidden = true;
+            document.getElementById("img-9").hidden = true;
+            document.getElementById("img-10").hidden = true;
+        }
+        // Click to show the image related to a specific destination
+        document.getElementById("amazonia").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-1").hidden = false;
+        });
+        document.getElementById("cambara").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-2").hidden = false;
+        });
+        document.getElementById("diamantina").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-3").hidden = false;
+        });
+        document.getElementById("jalapao").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-4").hidden = false;
+        });
+        document.getElementById("bonito").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-5").hidden = false;
+        });
+        document.getElementById("lencois").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-6").hidden = false;
+        });
+        document.getElementById("noronha").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-7").hidden = false;
+        });
+        document.getElementById("veadeiros").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-8").hidden = false;
+        });
+        document.getElementById("abrolhos").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-9").hidden = false;
+        });
+        document.getElementById("pantanal").addEventListener("click", function() {
+            hideImages();
+           document.getElementById("img-10").hidden = false;
+        });
+
+    </script>
+
+</html>
