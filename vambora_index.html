@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+
+            <link rel='stylesheet' type='text/css' href='estilos/vambora_style.css'>
+
+            <link rel="icon" type="image/png" sizes="32x32" href="img/faviconEcotur2.png" alt="Logotipo VAMBORA EcoTurismo Brasil">
+            <title>EcoTurismo Brasil</title>
+
+        </head>
+
+        <body>
+
+            <header>
+                <img src="img/VAMBORAnav.png" alt="Logotipo VAMBORA EcoTurismo Brasil" width="180" height="90">
+                <button
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="site-navigation"
+                >
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                </button>
+            <nav id="site-navigation">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#destinos">Destinos</a></li>
+                    <li><a href="#pacotes">Pacotes</a></li>
+                    <li><a href="#orcamento">Orçamentos</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                    <li><a href="#contatos">Contatos</a></li>
+                </ul>
+            </nav>
+            </header>
+
+            <section id="sobre" class="section-sobre">
+                <div class="sobre">
+                    <div class="sobre-conteudo">
+                        <p class="sobre-etiqueta">VAMBORA | ECOTURISMO BRASIL</p>
+                        <h1>O Brasil te espera!</h1>
+                        <div class="sobre-texto">
+                            <p>Somos uma empresa dedicada a promover o turismo sustentável e a conservação ambiental no Brasil.</p>
+                            <p>Criamos experiências que unem aventura, natureza e cultura, com roteiros personalizados e uma equipe próxima em cada etapa da viagem.</p>
+                        </div>
+                        <a class="sobre-cta" href="#destinos">
+                            Explore nossos destinos
+                        </a>
+                        <p class="sobre-nota">Descubra o Brasil de um jeito mais consciente. VAMBORA?</p>
+                    </div>
+
+                    <div class="sobre-visual">
+                        <img src="img/sobre-bg.jpg" alt="Viajante contemplando um vale verde entre montanhas">
+                        <div class="sobre-selo" aria-hidden="true">
+                            <i class="fa fa-map-marker"></i>
+                            <div>
+                                <span>Natureza, cultura e aventura</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="destinos">
+                <h2>DESTINOS</h2>
+                <div class="destinos-slider" role="region" aria-roledescription="carrossel" aria-label="Destinos ecoturísticos">
+                    <div class="destinos-track">
+                        <div class="destinos-grupo">
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="0">
+                                <img src="img/amazonia.jpg" alt="">
+                                <span>Amazônia</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="1">
+                                <img src="img/cambara-sul.jpg" alt="">
+                                <span>Cambará do Sul</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="2">
+                                <img src="img/chapada-diamantina.jpg" alt="">
+                                <span>Chapada Diamantina</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="3">
+                                <img src="img/jalapao.webp" alt="">
+                                <span>Jalapão</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="4">
+                                <img src="img/bonito.jpg" alt="">
+                                <span>Bonito</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="5">
+                                <img src="img/lencois.jpg" alt="">
+                                <span>Lençóis Maranhenses</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="6">
+                                <img src="img/noronha.jpg" alt="">
+                                <span>Fernando de Noronha</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="7">
+                                <img src="img/chapada-veadeiros.jpg" alt="">
+                                <span>Chapada dos Veadeiros</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="8">
+                                <img src="img/abrolhos-bahia.jpeg" alt="">
+                                <span>Abrolhos</span>
+                            </button>
+                            <button class="destino-card" type="button" aria-pressed="false" data-destination-index="9">
+                                <img src="img/pantanal.jpg" alt="">
+                                <span>Pantanal</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>   
+
+            <section id="pacotes">
+                <h2>PACOTES DE FÉRIAS</h2>
+                <div class="tab">
+                    <button class="tablinks" onclick="openYear(event, '2026')" id="defaultOpen">2026</button>
+                    <button class="tablinks" onclick="openYear(event, '2027')">2027</button>
+                </div>
+
+                <!-- Tab content -->
+                <div id="2026" class="tabcontent">
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Destino</th>
+                                <th>Partida</th>
+                                <th>Serviços</th>
+                                <th>Investimento</th>
+                            </tr>
+                        </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Amazônia</td>
+                                    <td>Outubro 2026</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>5 dias / 4 noites</p>
+                                        <p>Refeições incluídas</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 5.500</td>
+                                </tr>
+                                <tr>
+                                    <td>Cambará do Sul</td>
+                                    <td>Novembro 2026</td>
+                                    <td>
+                                        <p>Transporte + Hospedagem</p>
+                                        <p>3 dias / 2 noites</p>
+                                        <p>Refeições não incluídas</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 1.850</td>
+                                </tr>
+                                <tr>
+                                    <td>Chapada Diamantina</td>
+                                    <td>Novembro 2026</td>
+                                    <td>
+                                        <p>Transporte + Hospedagem</p>
+                                        <p>4 dias / 3 noites</p>
+                                        <p>Café da manhã incluído</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 1.960</td>
+                                </tr>
+                                <tr>
+                                    <td>Fernando de Noronha</td>
+                                    <td>Dezembro 2026</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>5 dias / 4 noites</p>
+                                        <p>Refeições não incluídas</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 4.690</td>
+                                </tr>
+                            </tbody>
+                    </table>
+                </div>
+
+                <div id="2027" class="tabcontent">
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Destino</th>
+                                <th>Partida</th>
+                                <th>Serviços</th>
+                                <th>Investimento</th>
+                            </tr>
+                            <tbody>
+                                <tr>
+                                    <td>Jalapão</td>
+                                    <td>Janeiro 2027</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>3 dias / 2 noites</p>
+                                        <p>Café da manhã incluído</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 2.490</td>
+                                </tr>
+                                <tr>
+                                    <td>Bonito</td>
+                                    <td>Janeiro 2027</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>4 dias / 3 noites</p>
+                                        <p>Café da manhã incluído</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 1.640</td>
+                                </tr>
+                                <tr>
+                                    <td>Chapada dos Veadeiros</td>
+                                    <td>Fevereiro 2027</td>
+                                    <td>
+                                        <p>Transporte + Hospedagem</p>
+                                        <p>6 dias / 5 noites</p>
+                                        <p>Refeições não incluídas</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 1.350</td>
+                                </tr>
+                                <tr>
+                                    <td>Abrolhos</td>
+                                    <td>Fevereiro 2027</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>5 dias / 4 noites</p>
+                                        <p>Café da manhã incluído</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 2.500</td>
+                                </tr>
+                                <tr>
+                                    <td>Lençóis Maranhenses</td>
+                                    <td>Março 2027</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>5 dias / 4 noites</p>
+                                        <p>Refeições incluídas</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 3.150</td>
+                                </tr>
+                                <tr>
+                                    <td>Pantanal</td>
+                                    <td>Maio 2027</td>
+                                    <td>
+                                        <p>Voo + Hospedagem</p>
+                                        <p>8 dias / 7 noites</p>
+                                        <p>Café da manhã incluído</p>
+                                        
+                                    </td>
+                                    <td>a partir de R$ 7.990</td>
+                                </tr>
+                            </tbody>
+                        </thead>
+                    </table>
+                </div>
+            </section>
+
+            <section id="orcamento">
+                <div class="orcamento-texto">
+                    <p class="orcamento-etiqueta">Vamos planejar juntos?</p>
+                    <h2>SUA VIAGEM DOS SONHOS COMEÇA AQUI!</h2>
+                    <ul class="orcamento-beneficios">
+                        <li>Roteiro pensado para você</li>
+                        <li>Experiências em contato com a natureza</li>
+                        <li>Atendimento próximo e personalizado</li>
+                    </ul>
+                </div>
+                
+                <form action="#" method="POST" class="orcamento-form">
+                    <div class="orcamento-form-heading">
+                        <p class="orcamento-etiqueta">3 passos rápidos</p>
+                        <h3 id="orcamento-form-titulo">Solicite seu orçamento personalizado</h3>
+                        <ol class="orcamento-progresso" aria-label="Etapas do orçamento">
+                            <li aria-current="step"><span>1</span> Viagem</li>
+                            <li><span>2</span> Preferências</li>
+                            <li><span>3</span> Contato</li>
+                        </ol>
+                    </div>
+
+                    <div class="orcamento-etapa" aria-labelledby="etapa-viagem">
+                        <h4 id="etapa-viagem" tabindex="-1">Sua viagem</h4>
+                        <p class="orcamento-etapa-ajuda">Escolha um destino e, se já souber, informe as datas.</p>
+                        <p>
+                            <label for="select-servico">Destino da viagem</label>
+                            <select id="select-servico" name="servico" required>
+                                <option value="">Selecione...</option>
+                                <option value="abrolhos">Abrolhos</option>
+                                <option value="amazonia">Amazônia</option>
+                                <option value="bonito">Bonito</option>
+                                <option value="cambara-sul">Cambará do Sul</option>
+                                <option value="chapada-diamantina">Chapada Diamantina</option>
+                                <option value="chapada-veadeiros">Chapada dos Veadeiros</option>
+                                <option value="fernando-noronha">Fernando de Noronha</option>
+                                <option value="jalapao">Jalapão</option>
+                                <option value="lencois-maranhenses">Lençóis Maranhenses</option>
+                                <option value="pantanal">Pantanal</option>
+                            </select>
+                        </p>
+                        <div class="flex-input">
+                            <p>
+                                <label for="data-partida">Data de partida</label>
+                                <input type="date" id="data-partida" name="data-partida">
+                            </p>
+                            <p>
+                                <label for="data-retorno">Data de retorno</label>
+                                <input type="date" id="data-retorno" name="data-retorno">
+                            </p>
+                        </div>
+                        <div class="orcamento-navegacao">
+                            <span></span>
+                            <button type="button" data-next-step>Continuar</button>
+                        </div>
+                    </div>
+
+                    <div class="orcamento-etapa" aria-labelledby="etapa-preferencias">
+                        <h4 id="etapa-preferencias" tabindex="-1">Suas preferências</h4>
+                        <p class="orcamento-etapa-ajuda">Conte um pouco mais sobre o tipo de experiência que procura.</p>
+                        <p>
+                            <label for="viajantes">Número de viajantes</label>
+                            <input type="number" id="viajantes" name="viajantes" value="1" min="1" max="15">
+                        </p>
+                        <fieldset class="orcamento-opcoes">
+                            <legend>Preferência de alojamento</legend>
+                            <div class="orcamento-checkboxes">
+                                <label><input type="checkbox" name="hotel" value="Hotel"> Hotel</label>
+                                <label><input type="checkbox" name="pousada" value="Pousada"> Pousada</label>
+                                <label><input type="checkbox" name="casa_ferias" value="Casa de Férias"> Casa de férias</label>
+                                <label><input type="checkbox" name="acampamento" value="Acampamento"> Acampamento</label>
+                                <label><input type="checkbox" name="resort" value="Resort"> Resort</label>
+                            </div>
+                        </fieldset>
+                        <div class="flex-input">
+                            <fieldset class="orcamento-opcoes">
+                                <legend>Precisa de transporte?</legend>
+                                <label><input type="radio" name="transporte" value="s" checked> Sim</label>
+                                <label><input type="radio" name="transporte" value="n"> Não</label>
+                            </fieldset>
+                            <fieldset class="orcamento-opcoes">
+                                <legend>Precisa de guia?</legend>
+                                <label><input type="radio" name="guia" value="s" checked> Sim</label>
+                                <label><input type="radio" name="guia" value="n"> Não</label>
+                            </fieldset>
+                        </div>
+                        <p>
+                            <label for="info">Informações adicionais</label>
+                            <textarea id="info" name="info" rows="3" maxlength="250"></textarea>
+                        </p>
+                        <div class="orcamento-navegacao">
+                            <button type="button" class="orcamento-voltar" data-previous-step>Voltar</button>
+                            <button type="button" data-next-step>Continuar</button>
+                        </div>
+                    </div>
+
+                    <div class="orcamento-etapa" aria-labelledby="etapa-contato">
+                        <h4 id="etapa-contato" tabindex="-1">Seus dados de contato</h4>
+                        <p class="orcamento-etapa-ajuda">Vamos usar esses dados para conversar sobre sua proposta.</p>
+                        <p>
+                            <label for="nome-cliente">Nome completo</label>
+                            <input type="text" id="nome-cliente" name="nome" required minlength="10">
+                        </p>
+                        <p>
+                            <label for="email-cliente">E-mail</label>
+                            <input type="email" id="email-cliente" name="email" required placeholder="exemplo@email.com">
+                        </p>
+                        <p>
+                            <label for="tel-cliente">Telefone (opcional)</label>
+                            <input type="tel" id="tel-cliente" name="telefone" placeholder="(00) 00000-0000" pattern="\(\d{2}\) \d{5}-\d{4}">
+                        </p>
+                        <div class="orcamento-navegacao">
+                            <button type="button" class="orcamento-voltar" data-previous-step>Voltar</button>
+                            <button id="solicitar" type="submit">Solicitar orçamento</button>
+                        </div>
+                    </div>
+                </form>
+                <img class="orcamento-ilustracao" src="img/personalizada.png" alt="Ilustração de uma mulher viajante com mochila descobrindo a natureza" width="80%">
+            </section>
+
+            <section id="localizacao">
+                <h2>LOCALIZAÇÃO</h2>
+                <div class="localizacao-endereco">
+                    <iframe src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Cidade_do_Rio_de_Janeiro_%28Centro%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" title="Mapa do Centro do Rio de Janeiro" frameborder="0"></iframe>
+                    <p>Rua da Empresa VAMBORA EcoTurismo, nº 21 - Rio de Janeiro/RJ, 00000-000, Brasil</p>
+                </div>
+            </section>
+
+            <footer>
+                <div class="containerfooter">
+                    <section id="contatos">
+                        <h2>CONTATOS</h2>
+                        <p class="email-ecotur">vambora.ecotur@gmail.com</p>
+                        <p class="tel-ecotur">+55 21 8326-8687</p>
+                    </section>
+
+                    <section id="copyright">
+                        <img src="img/VAMBORA-Photoroom.png" alt="Logotipo VAMBORA EcoTurismo Brasil" width="80" height="80">
+                        <p>&copy; 2026 VAMBORA EcoTurismo Brasil. Todos os direitos reservados.</p>
+                    </section>
+
+                    <section id="sociais">
+                        <h2>REDES SOCIAIS</h2>
+                        <a href="https://www.instagram.com" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                    </section>
+                </div>
+            </footer>
+
+        </body>
+
+        <script src="scripts/scripts.js"></script>
+
+    </html>
