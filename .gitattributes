@@ -1,3 +1,2 @@
 * linguist-vendored
 *.scss linguist-vendored=false
-*.less linguist-vendored=false
